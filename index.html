@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Бесік той & Мерейтой · Адия & Сардарбек</title>
-<meta name="description" content="Адияның бесік тойы және Сардарбектің 63 жас мерейтойы. 7 қаңтар 2027, Алматы.">
-<meta property="og:title" content="Бесік той & Мерейтой">
-<meta property="og:description" content="Адияның бесік тойы және Сардарбектің 63 жас мерейтойы. 07.01.2027">
+<title>Адияның бесік тойы</title>
+<meta name="description" content="Адияның бесік тойына шақырамыз. 7 қаңтар 2027, Алматы.">
+<meta property="og:title" content="Адияның бесік тойы">
+<meta property="og:description" content="Сіздерді немереміз Адияның бесік тойына шақырамыз. 07.01.2027">
 <meta name="theme-color" content="#0b1626">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,10 +83,10 @@ section{position:relative;padding:88px 28px}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,16vw,70px);line-height:1.05;letter-spacing:-.01em}
 .hero h1 > span{display:block;padding-bottom:4px}
 .hero h1 .amp{font-style:italic;font-size:.62em;line-height:1.2;color:var(--gold);margin:2px 0}
-.hero .pair{margin-top:40px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;width:100%;max-width:330px}
-.hero .pair .n{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.15;padding-bottom:2px}
-.hero .pair .k{display:block;margin-top:4px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--text-dim)}
-.hero .pair .bar{width:1px;height:56px;background:linear-gradient(transparent,var(--gold),transparent)}
+.hero .baby{margin-top:26px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;width:100%;max-width:330px}
+.hero .baby .n{font-family:var(--serif);font-style:italic;font-size:56px;line-height:1.15;padding:0 6px 6px}
+.hero .baby .bar{height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.hero .baby .bar:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
 .hero .date{margin-top:34px;font-family:var(--serif);font-size:19px;letter-spacing:.42em;color:var(--gold-hi);padding-left:.42em}
 
 /* split-letter kinetic type */
@@ -122,10 +122,6 @@ section{position:relative;padding:88px 28px}
 .joy.a .moon{position:absolute;right:-34px;top:50%;width:180px;transform:translateY(-50%);color:var(--gold)}
 .joy.a .moon .glow{animation:breathe 5s ease-in-out infinite}
 @keyframes breathe{50%{opacity:.45}}
-.joy.b{text-align:right}
-.joy.b .big{position:absolute;left:-18px;top:50%;width:250px;transform:translateY(-50%);opacity:.45}
-.joy.b .big text{fill:none;stroke:var(--gold);stroke-width:1.2;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 3.2s var(--ease) .3s}
-.joy.b.in .big text{stroke-dashoffset:0}
 
 /* ---------- DATE ---------- */
 .when{text-align:center}
@@ -227,7 +223,6 @@ footer .bye{margin-top:34px;font-family:var(--serif);font-size:22px;color:var(--
   #gate.open{opacity:0;transition:opacity .8s ease}
   #gate.open .door.l,#gate.open .door.r{transform:none}
   #gate .burst{display:none}
-  .joy.b .big text{stroke-dashoffset:0;transition:none}
   .timeline .fill{transform:none;transition:none}
 }
 </style>
@@ -265,7 +260,7 @@ footer .bye{margin-top:34px;font-family:var(--serif);font-size:22px;color:var(--
   <div class="burst"></div>
   <div class="seal">
     <div class="shan draw" data-shan></div>
-    <div class="ttl foil foil-anim"><span data-f="babyName"></span> &amp; <span data-f="fatherName"></span></div>
+    <div class="ttl foil foil-anim"><span data-f="babyNameGen"></span> бесік тойы</div>
     <div class="sub" data-f="dateShort"></div>
     <button class="btn pulse open-btn" id="openBtn">Шақыруды ашу</button>
   </div>
@@ -280,13 +275,11 @@ footer .bye{margin-top:34px;font-family:var(--serif);font-size:22px;color:var(--
   <p class="eyebrow rv">Сіздерді тойға шақырамыз</p>
   <h1>
     <span class="split foil" data-split>Бесік той</span>
-    <span class="amp split" data-split style="--d:500ms">&amp;</span>
-    <span class="split foil" data-split style="--d:700ms" data-f="jubileeTitle"></span>
   </h1>
-  <div class="pair rv" style="--d:1300ms">
-    <div><div class="n" data-f="babyName"></div><span class="k">бесік той</span></div>
+  <div class="baby rv" style="--d:900ms">
     <span class="bar"></span>
-    <div><div class="n" data-f="fatherName"></div><span class="k"><span data-f="fatherAge"></span> жас</span></div>
+    <div class="n foil foil-anim" data-f="babyName"></div>
+    <span class="bar"></span>
   </div>
   <div class="date rv" style="--d:1500ms" data-f="dateShort"></div>
 </section>
@@ -298,7 +291,7 @@ footer .bye{margin-top:34px;font-family:var(--serif);font-size:22px;color:var(--
   <svg class="orn rv" viewBox="0 0 200 60"><use href="#horn"/></svg>
   <h2 class="rv">Құрметті қонақтар!</h2>
   <p class="lead rv" style="--d:120ms">Ағайын-туыс, бауырлар, нағашы-жиен, бөлелер, құда-жекжат, дос-жаран, әріптестер, көршілер!</p>
-  <p class="body rv" style="--d:240ms">Сіздерді <span data-f="babyRelation"></span> <b data-f="babyName"></b> бесік тойына және <span data-f="fatherRelation"></span> <b data-f="fatherName"></b> <span data-f="fatherAge"></span> жас мерейтойына арналған ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!</p>
+  <p class="body rv" style="--d:240ms">Сіздерді <span data-f="babyRelation"></span> <b data-f="babyNameGen"></b> бесік тойына арналған ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!</p>
 </section>
 
 <!-- ===== TWO JOYS ===== -->
@@ -312,12 +305,6 @@ footer .bye{margin-top:34px;font-family:var(--serif);font-size:22px;color:var(--
     <div class="tag">Бесік той</div>
     <div class="nm foil foil-anim" data-f="babyName"></div>
     <p>Немереміздің бесікке бөленуі</p>
-  </article>
-  <article class="joy b rv" style="--d:120ms">
-    <svg class="big" viewBox="0 0 230 190" aria-hidden="true"><text x="2" y="168" font-family="Cormorant Garamond, Georgia, serif" font-weight="300" font-size="210" data-f="fatherAge"></text></svg>
-    <div class="tag">Мерейтой</div>
-    <div class="nm foil foil-anim" data-f="fatherName"></div>
-    <p><span data-f="fatherAge"></span> жас мерейтойы</p>
   </article>
 </section>
 
@@ -399,17 +386,11 @@ const CONFIG = {
   babyName: "Адия",                   // баланың аты
   babyRelation: "немереміз",          // ұлымыз / қызымыз / немереміз
   babyNameGen: "Адияның",             // баланың аты, ілік септігінде (шақыру мәтіні үшін)
-  fatherName: "Сардарбек",            // мерейтой иесі
-  fatherNameGen: "Сардарбектің",      // мерейтой иесі, ілік септігінде
-  fatherRelation: "отағасы",          // әкеміз / атамыз / отағасы
-  fatherAge: 63,
-  jubileeTitle: "Мерейтой",
   date: "2027-01-07T13:00:00+05:00",  // күні мен уақыты (Алматы)
   durationHours: 5,                   // күнтізбе үшін
   program: [
     ["13:00", "Қонақтарды қарсы алу"],
     ["13:30", "Бесік той рәсімі"],
-    ["14:30", "Мерейтой салтанаты"],
   ],
   venue: "«Алтын» банкет залы",
   address: "Алматы қ., Қалқаман-2 ш.а., Ашимов к-сі, 241",
@@ -440,8 +421,6 @@ const F = {
 };
 document.querySelectorAll("[data-f]").forEach(el => { { const v = F[el.dataset.f]; el.textContent = v == null ? "" : v; } });
 // greeting sentence uses genitive forms
-document.querySelectorAll(".greet .body b")[0].textContent = CONFIG.babyNameGen;
-document.querySelectorAll(".greet .body b")[1].textContent = CONFIG.fatherNameGen;
 $("#hosts").textContent = CONFIG.hosts.join(" & ");
 $("#map").href = CONFIG.mapUrl;
 
@@ -498,7 +477,7 @@ document.querySelectorAll("[data-split]").forEach(el => {
   const z = d => d.toISOString().replace(/[-:]|\.\d{3}/g,"");
   const end = new Date(when.getTime() + CONFIG.durationHours*3600e3);
   $("#gcal").href = "https://calendar.google.com/calendar/render?" + new URLSearchParams({
-    action:"TEMPLATE", text:`Бесік той & Мерейтой: ${CONFIG.babyName}, ${CONFIG.fatherName}`,
+    action:"TEMPLATE", text:`${CONFIG.babyNameGen} бесік тойы`,
     dates:`${z(when)}/${z(end)}`, location:`${CONFIG.venue}, ${CONFIG.address}`, details:CONFIG.mapUrl,
   });
 })();
@@ -586,7 +565,7 @@ $("#rsvp").addEventListener("submit", e => {
   if (!name || !ans) return;
   $("#sendBtn").disabled = true;
   if (CONFIG.sheetUrl) fetch(CONFIG.sheetUrl, {method:"POST", mode:"no-cors", headers:{"Content-Type":"text/plain;charset=utf-8"}, body:JSON.stringify({name, answer:ans})}).catch(()=>{});
-  if (CONFIG.whatsapp) window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(`Бесік той & мерейтой: ${name}, ${ans}`)}`, "_blank");
+  if (CONFIG.whatsapp) window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(`Бесік той: ${name}, ${ans}`)}`, "_blank");
   confetti($("#sendBtn"));
   $("#doneMsg").textContent = ans.startsWith("Өкінішке") ? "Хабарлағаныңызға рақмет." : `${name}, сізді тойда күтеміз!`;
   $("#rsvpSec").classList.add("sent");
